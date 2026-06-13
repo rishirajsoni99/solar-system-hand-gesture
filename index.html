@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Planet with Hand Signs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 Moving Planet with Hand Signs</h1>
+        <p class="subtitle">A planet orbiting with interactive hand signs</p>
+        
+        <canvas id="canvas"></canvas>
+        
+        <div class="controls">
+            <button id="pausePlayBtn" class="btn">⏸ Pause</button>
+            <button id="resetBtn" class="btn">🔄 Reset</button>
+            <label class="slider-label">
+                Speed: <span id="speedValue">1.0</span>x
+                <input type="range" id="speedSlider" min="0.5" max="3" step="0.1" value="1">
+            </label>
+            <label class="slider-label">
+                Rotation: <span id="rotationValue">1.0</span>x
+                <input type="range" id="rotationSlider" min="0.5" max="3" step="0.1" value="1">
+            </label>
+        </div>
+        
+        <div class="info">
+            <h3>Hand Signs:</h3>
+            <ul>
+                <li>👋 Waving - Happy state</li>
+                <li>✌️ Peace - Moving forward</li>
+                <li>👍 Thumbs up - Positive energy</li>
+                <li>🤘 Rock on - High speed</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
